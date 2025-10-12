@@ -2,7 +2,7 @@
 
  💫 About Me:
  <br><br>
-🔭 I’m currently working on:<br>Autonomous robots for sustainibility<br><br>👯 I’m looking to collaborate on:<br>Virtual Reality and robotics teleoperation<br><br>🌱 I’m currently learning:<br>Javascript and React<br><br>💬 Ask me about:<br>Unity 3D Engine, C# and C++ programming, Oculus Quest 2 and Steam Valve Headsets, Reinforcement Learning (RL) and any general robotics development questions.<br><br>⚡ Fun fact:<br>I love decoding technical stuff.
+🔭 I’m currently working on:<br>Autonomous robots for sustainability <br><br>👯 I’m looking to collaborate on:<br>Virtual Reality and robotics teleoperation<br><br>🌱 I’m currently learning:<br>Javascript and React<br><br>💬 Ask me about:<br>Unity 3D Engine, C# and C++ programming, Oculus Quest 2 and Steam Valve Headsets, Reinforcement Learning (RL) and any general robotics development questions.<br><br>⚡ Fun fact:<br>I love decoding technical stuff.
 
 
 ## 🌐 Socials:
@@ -82,6 +82,13 @@
 ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) 
 ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF)
 
+
+
+# 📊 GitHub Stats:
+
+[![Jawad's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=syedjawadakhtar)](https://github.com/syedjawadakhtar/github-readme-stats)
+
+_'Other' indicates `.xacro` and `.urdf` file formats used for making robot descriptions in Gazebo and ROS._
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=syedjawadakhtar&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
